@@ -1,0 +1,5 @@
+# Optional: embedded GGUF polish model (llm_backend = gguf) instead of an Ollama-style server.
+# The plain wheel runs on CPU. For GPU offload install the CUDA / Metal build as described in the
+# llama-cpp-python docs. The model itself downloads from Hugging Face on first use (~1.3 GB for the default).
+llama-cpp-python>=0.3
+huggingface_hub>=0.26

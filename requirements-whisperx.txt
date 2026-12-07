@@ -1,0 +1,4 @@
+# Optional: WhisperX backend (engine = whisperx) for wav2vec2 forced alignment (tighter word timing).
+# Install PyTorch FIRST, matching your hardware, from https://pytorch.org/get-started/locally/ , then:
+#   pip install -r requirements-whisperx.txt
+whisperx>=3.3

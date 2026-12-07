@@ -1,0 +1,5 @@
+# Core install: faster-whisper transcription (CPU or NVIDIA GPU), no PyTorch needed.
+#   pip install -r requirements.txt
+# For an NVIDIA GPU, faster-whisper also needs the CUDA 12 cuBLAS + cuDNN 9 libraries:
+#   pip install nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"   (Linux/Windows; see README)
+faster-whisper>=1.1,<2

@@ -1,0 +1,2 @@
+# Test runner for the unit tests (the tests need nothing else: no models, no GPU, no ffmpeg).
+pytest>=7

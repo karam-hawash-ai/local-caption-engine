@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy this file to data/glossary.json and make it yours. 'terms' are spelled correctly and fed to Whisper as a hint (layer 1) and to the LLM polish (layer 3). 'rules' map known mishearings ('variants') to the 'correct' term, matched case-insensitively on whole words (layer 2). Keep variants CONSERVATIVE: only clearly wrong forms, never ordinary English words, because a rule replaces the whole matched phrase.",
+  "terms": ["GitHub", "API", "JSON", "SQL", "PostgreSQL", "Kubernetes", "ffmpeg", "n8n", "Python", "JavaScript"],
+  "rules": [
+    {"correct": "GitHub", "variants": ["git hub", "get hub"]},
+    {"correct": "API", "variants": ["a p i", "a.p.i."]},
+    {"correct": "SQL", "variants": ["s q l"]},
+    {"correct": "PostgreSQL", "variants": ["postgres q l", "post gress", "postgres sequel"]},
+    {"correct": "Kubernetes", "variants": ["cooper netties", "cube er netties", "kuber netes"]},
+    {"correct": "ffmpeg", "variants": ["f f mpeg", "f f m peg", "ff mpeg"]},
+    {"correct": "n8n", "variants": ["n 8 n", "n eight n", "n 10 n"]}
+  ]
+}

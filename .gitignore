@@ -1,0 +1,8 @@
+.venv/
+venv/
+models/
+data/config.json
+data/glossary.json
+__pycache__/
+*.pyc
+.pytest_cache/
